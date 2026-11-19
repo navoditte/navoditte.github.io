@@ -1,0 +1,212 @@
+/* Film & TV: a wall of framed posters */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.8rem 1.4rem;
+  padding: 0.6rem 0 1rem;
+}
+
+@media (max-width: 599px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem 0.9rem; }
+}
+
+@media (max-width: 439px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1rem; }
+}
+
+.card {
+  display: block;
+  width: 100%;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+/* the frame */
+
+.frame {
+  display: block;
+  --t: clamp(5px, 1.1vw, 9px);
+  --wood: #5b3a22;
+  --grain: rgba(0, 0, 0, 0.07);
+
+  position: relative;
+  padding: var(--t);
+  background-color: var(--wood);
+  background-image:
+    linear-gradient(to bottom right, transparent calc(50% - 0.5px), rgba(0, 0, 0, 0.4) calc(50% - 0.5px), rgba(0, 0, 0, 0.4) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(to bottom left, transparent calc(50% - 0.5px), rgba(0, 0, 0, 0.4) calc(50% - 0.5px), rgba(0, 0, 0, 0.4) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(to top right, transparent calc(50% - 0.5px), rgba(0, 0, 0, 0.4) calc(50% - 0.5px), rgba(0, 0, 0, 0.4) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(to top left, transparent calc(50% - 0.5px), rgba(0, 0, 0, 0.4) calc(50% - 0.5px), rgba(0, 0, 0, 0.4) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0) 45%, rgba(0, 0, 0, 0.22)),
+    repeating-linear-gradient(90deg, var(--grain) 0 1px, transparent 1px 4px);
+  background-size:
+    var(--t) var(--t), var(--t) var(--t), var(--t) var(--t), var(--t) var(--t), auto, auto;
+  background-position: 0 0, 100% 0, 0 100%, 100% 100%, 0 0, 0 0;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat;
+  border-radius: 2px;
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.22),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.4),
+    0 8px 12px -6px rgba(46, 42, 32, 0.55),
+    0 1px 2px rgba(46, 42, 32, 0.35);
+  transition: translate 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s ease, opacity 0.2s ease, filter 0.2s ease;
+}
+
+.frame.w-walnut { --wood: #5b3a22; }
+.frame.w-oak { --wood: #a9783f; }
+.frame.w-ebony { --wood: #2b2118; --grain: rgba(255, 255, 255, 0.04); }
+.frame.w-cherry { --wood: #7a3b26; }
+.frame.w-maple { --wood: #c8a26a; }
+
+.art {
+  display: block;
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  background: #1c1a17;
+}
+
+.art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* depth + a faint glass glare */
+.art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 38%);
+  box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(0, 0, 0, 0.4);
+}
+
+.art .no-poster {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  text-align: center;
+  color: #e9e1cd;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: linear-gradient(160deg, #3a3f46, #22252a);
+}
+
+.heart {
+  --hs: clamp(22px, 3vw, 28px);
+  position: absolute;
+  top: calc(var(--t) + 5px);
+  right: calc(var(--t) + 5px);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--hs);
+  height: var(--hs);
+  border-radius: 28%;
+  background: #e5506a;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  pointer-events: none;
+}
+
+.heart svg {
+  width: 62%;
+  height: auto;
+  fill: #fff;
+}
+
+.heart.inline {
+  --hs: 24px;
+  position: static;
+  display: inline-flex;
+  vertical-align: 0.12em;
+  margin-left: 0.5rem;
+}
+
+.caption {
+  display: block;
+  margin-top: 0.55rem;
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+
+.caption b {
+  display: block;
+  color: var(--text);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.caption .meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.55rem;
+  margin-top: 0.15rem;
+}
+
+.caption .stars {
+  font-size: 1rem;
+}
+
+.card:hover .frame,
+.card:focus-visible .frame,
+.card.selected .frame {
+  translate: 0 -5px;
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.22),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.4),
+    0 16px 18px -10px rgba(46, 42, 32, 0.6),
+    0 1px 2px rgba(46, 42, 32, 0.35);
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.grid:hover .card:not(:hover):not(.selected) .frame {
+  opacity: 0.8;
+  filter: saturate(0.85);
+}
+
+/* details panel extras */
+
+.panel-poster {
+  width: 96px;
+  flex-shrink: 0;
+  border-radius: 2px;
+  box-shadow: 3px 3px 0 var(--border);
+}
+
+.panel-sub {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.facts dd {
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .frame {
+    transition: none;
+  }
+}

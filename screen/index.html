@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Film &amp; TV — navo-das</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=dev">
+  <link rel="stylesheet" href="../css/reviews.css?v=dev">
+  <link rel="stylesheet" href="../css/screen.css?v=dev">
+</head>
+<body>
+<!--
+  AGENT NOTES (not rendered). For AI coding agents maintaining this repo; visitors can ignore.
+
+  Titles live in data/screen.json. To add one, run scripts/add-title.py (see its docstring):
+  it finds the Wikipedia page, saves the poster URL, director, top-billed cast, runtime,
+  country and language. Check the "matched:" line it prints; pass --year for remakes.
+  Never invent "rating", "watched" or "review"; leave them blank if not given.
+  Posters are Wikipedia infobox images hotlinked from Wikimedia (non-free, shown for commentary).
+  Reload with a hard refresh to check; the browser caches JSON and CSS aggressively.
+-->
+  <div class="wrapper">
+    <header class="site-header">
+      <a class="brand" href="../index.html">navo-das</a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="../blog/index.html">Books</a>
+        <a href="index.html" class="active">Film &amp; TV</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Film &amp; TV</h1>
+      <p class="tagline">Films I've watched.</p>
+
+      <div class="search">
+        <input id="search" type="search" placeholder="Search title, director, actor…  ( / )" aria-label="Search films and TV" autocomplete="off" spellcheck="false">
+      </div>
+
+      <div class="controls">
+        <label for="sort">Sort</label>
+        <select id="sort"></select>
+        <div class="view-toggle" id="types" role="group" aria-label="Type">
+          <button type="button" data-type="" aria-pressed="true">All</button>
+          <button type="button" data-type="film" aria-pressed="false">Film</button>
+          <button type="button" data-type="tv" aria-pressed="false">TV</button>
+        </div>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+
+      <div id="grid" class="grid"></div>
+      <noscript><p class="empty-state">The wall needs JavaScript. The raw list lives in <a href="../data/screen.json">screen.json</a>.</p></noscript>
+    </main>
+
+    <div class="backdrop" id="backdrop"></div>
+    <aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" aria-hidden="true" inert>
+      <button type="button" class="panel-close" id="panel-close" aria-label="Close details">&times;</button>
+      <div id="panel-body"></div>
+    </aside>
+
+    <footer class="site-footer">
+      &copy; 2026 navoditte
+      <p class="footer-note">posters via <a href="https://en.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a></p>
+    </footer>
+  </div>
+
+  <script src="../js/screen.js?v=dev" defer></script>
+  <script src="../js/leaf.js?v=dev" defer></script>
+</body>
+</html>

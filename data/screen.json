@@ -1,0 +1,1731 @@
+[
+  {
+    "title": "La Bola Negra",
+    "type": "film",
+    "year": 2026,
+    "wiki": "La bola negra",
+    "director": [
+      "Javier Calvo (actor)",
+      "Javier Calvo",
+      "Javier Ambrossi"
+    ],
+    "cast": [
+      "Guitarricadelafuente",
+      "Miguel Bernardeau",
+      "Carlos González (actor)",
+      "Carlos González"
+    ],
+    "runtime": 159,
+    "country": [
+      "Spain",
+      "France"
+    ],
+    "language": [
+      "Spanish"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/15/La_Bola_Negra_Teaser.jpg",
+    "rating": 5,
+    "liked": true,
+    "watched": "2026-11-19",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Primetime",
+    "type": "film",
+    "year": 2026,
+    "wiki": "Primetime (film)",
+    "director": [
+      "Lance Oppenheim"
+    ],
+    "cast": [
+      "Robert Pattinson",
+      "Merritt Wever",
+      "Skyler Gisondo",
+      "Matthew Maher"
+    ],
+    "runtime": 109,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Primetime_poster.jpeg",
+    "rating": 3.5,
+    "watched": "2026-11-07",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Odyssey",
+    "type": "film",
+    "year": 2026,
+    "wiki": "The Odyssey (2026 film)",
+    "director": [
+      "Christopher Nolan"
+    ],
+    "cast": [
+      "Matt Damon",
+      "Tom Holland",
+      "Anne Hathaway",
+      "Robert Pattinson"
+    ],
+    "runtime": 173,
+    "country": [
+      "United States",
+      "United Kingdom"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/90/The_Odyssey_%282026_film%29_poster.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2026-08-01",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Backrooms",
+    "type": "film",
+    "year": 2026,
+    "wiki": "Backrooms (film)",
+    "director": [
+      "Kane Parsons"
+    ],
+    "cast": [
+      "Chiwetel Ejiofor",
+      "Renate Reinsve",
+      "Mark Duplass",
+      "Finn Bennett"
+    ],
+    "runtime": 110,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/3d/Backrooms_%28film%29_poster.jpg",
+    "rating": 3.5,
+    "watched": "2026-07-26",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Brazil",
+    "type": "film",
+    "year": 1985,
+    "wiki": "Brazil (1985 film)",
+    "director": [
+      "Terry Gilliam"
+    ],
+    "cast": [
+      "Jonathan Pryce",
+      "Robert De Niro",
+      "Katherine Helmond",
+      "Ian Holm"
+    ],
+    "runtime": 142,
+    "country": [
+      "United Kingdom",
+      "United States"
+    ],
+    "language": [
+      "English",
+      "French",
+      "German"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e9/Brazil_%281985_film%29_poster.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2026-05-30",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Rental Family",
+    "type": "film",
+    "year": 2025,
+    "wiki": "Rental Family",
+    "director": [
+      "Hikari"
+    ],
+    "cast": [
+      "Brendan Fraser",
+      "Takehiro Hira",
+      "Mari Yamamoto",
+      "Shannon Mahina Gorman"
+    ],
+    "runtime": 110,
+    "country": [
+      "United States",
+      "Japan"
+    ],
+    "language": [
+      "English",
+      "Japanese"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c1/Rental_Family_poster.jpg",
+    "rating": 3.5,
+    "watched": "2026-05-14",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "If I Had Legs I'd Kick You",
+    "type": "film",
+    "year": 2025,
+    "wiki": "If I Had Legs I'd Kick You",
+    "director": [
+      "Mary Bronstein"
+    ],
+    "cast": [
+      "Rose Byrne",
+      "Conan O'Brien",
+      "Danielle Macdonald",
+      "Christian Slater"
+    ],
+    "runtime": 113,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/08/If_I_Had_Legs_I%27d_Kick_You_poster.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2026-05-03",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Project Hail Mary",
+    "type": "film",
+    "year": 2026,
+    "wiki": "Project Hail Mary (film)",
+    "director": [
+      "Phil Lord",
+      "Christopher Miller"
+    ],
+    "cast": [
+      "Ryan Gosling",
+      "Sandra Hüller",
+      "James Ortiz",
+      "Lionel Boyce"
+    ],
+    "runtime": 156,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/3b/Project_Hail_Mary_poster.jpg",
+    "rating": 3.5,
+    "watched": "2026-04-11",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Dead Poets Society",
+    "type": "film",
+    "year": 1989,
+    "wiki": "Dead Poets Society",
+    "director": [
+      "Peter Weir"
+    ],
+    "cast": [
+      "Robin Williams"
+    ],
+    "runtime": 128,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/Dead_poets_society.png",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2026-04-05",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Three Colours: Red",
+    "type": "film",
+    "year": 1994,
+    "wiki": "Three Colours: Red",
+    "director": [
+      "Krzysztof Kieślowski"
+    ],
+    "cast": [
+      "Irène Jacob",
+      "Jean-Louis Trintignant",
+      "Jean-Pierre Lorit",
+      "Frédérique Feder"
+    ],
+    "runtime": 99,
+    "country": [
+      "France",
+      "Poland",
+      "Switzerland"
+    ],
+    "language": [
+      "French"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0a/Three_Colors-Red.jpg",
+    "rating": 5,
+    "liked": true,
+    "watched": "2026-04-04",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "No Other Choice",
+    "type": "film",
+    "year": 2025,
+    "wiki": "No Other Choice",
+    "director": [
+      "Park Chan-wook"
+    ],
+    "cast": [
+      "Lee Byung-hun",
+      "Son Ye-jin",
+      "Park Hee-soon",
+      "Lee Sung-min"
+    ],
+    "runtime": 139,
+    "country": [
+      "South Korea"
+    ],
+    "language": [
+      "Korean"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/12/No_Other_Choice_film_poster.jpeg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2026-03-27",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Sinners",
+    "type": "film",
+    "year": 2025,
+    "wiki": "Sinners (2025 film)",
+    "director": [
+      "Ryan Coogler"
+    ],
+    "cast": [
+      "Michael B. Jordan",
+      "Hailee Steinfeld",
+      "Miles Caton",
+      "Jack O'Connell"
+    ],
+    "runtime": 137,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5f/Sinners_%282025_film%29_poster.jpg",
+    "rating": 3,
+    "watched": "2026-03-24",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "One Battle After Another",
+    "type": "film",
+    "year": 2025,
+    "wiki": "One Battle After Another",
+    "director": [
+      "Paul Thomas Anderson"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Sean Penn",
+      "Benicio del Toro",
+      "Regina Hall"
+    ],
+    "runtime": 162,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5d/One_Battle_After_Another.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2026-03-20",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "It Was Just an Accident",
+    "type": "film",
+    "year": 2025,
+    "wiki": "It Was Just an Accident",
+    "director": [
+      "Jafar Panahi"
+    ],
+    "cast": [
+      "Vahid Mobasseri",
+      "Mariam Afshari",
+      "Ebrahim Azizi",
+      "Hadis Pakbaten"
+    ],
+    "runtime": 104,
+    "country": [
+      "Iran",
+      "France",
+      "Luxembourg"
+    ],
+    "language": [
+      "Persian",
+      "Azerbaijani"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/84/Un_Simple_Accident_2025.jpeg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2026-03-08",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Sorry, Baby",
+    "type": "film",
+    "year": 2025,
+    "wiki": "Sorry, Baby (2025 film)",
+    "director": [
+      "Eva Victor"
+    ],
+    "cast": [
+      "Eva Victor",
+      "Naomi Ackie",
+      "Louis Cancelmi",
+      "Kelly McCormack"
+    ],
+    "runtime": 103,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5c/Sorry%2C_Baby_poster.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2026-02-21",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Sentimental Value",
+    "type": "film",
+    "year": 2025,
+    "wiki": "Sentimental Value",
+    "director": [
+      "Joachim Trier"
+    ],
+    "cast": [
+      "Renate Reinsve",
+      "Stellan Skarsgård",
+      "Inga Ibsdotter Lilleaas",
+      "Elle Fanning"
+    ],
+    "runtime": 133,
+    "country": [
+      "Norway",
+      "France",
+      "Germany",
+      "Denmark",
+      "Sweden",
+      "United Kingdom"
+    ],
+    "language": [
+      "Norwegian",
+      "English",
+      "Swedish",
+      "Danish"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5c/Sentimental_Value_2025.jpeg",
+    "rating": 5,
+    "liked": true,
+    "watched": "2026-02-14",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Nomadland",
+    "type": "film",
+    "year": 2020,
+    "wiki": "Nomadland",
+    "director": [
+      "Chloé Zhao"
+    ],
+    "cast": [
+      "Frances McDormand",
+      "David Strathairn",
+      "Linda May",
+      "Charlene Swankie"
+    ],
+    "runtime": 108,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a5/Nomadland_poster.jpeg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2026-02-06",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Bugonia",
+    "type": "film",
+    "year": 2025,
+    "wiki": "Bugonia (film)",
+    "director": [
+      "Yorgos Lanthimos"
+    ],
+    "cast": [
+      "Emma Stone",
+      "Jesse Plemons",
+      "Aidan Delbis",
+      "Stavros Halkias"
+    ],
+    "runtime": 118,
+    "country": [
+      "United Kingdom",
+      "Ireland",
+      "South Korea",
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/27/Bugonia_film_poster.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2026-02-06",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Wake Up Dead Man",
+    "type": "film",
+    "year": 2025,
+    "wiki": "Wake Up Dead Man",
+    "director": [
+      "Rian Johnson"
+    ],
+    "cast": [
+      "Daniel Craig",
+      "Josh O'Connor",
+      "Glenn Close",
+      "Josh Brolin"
+    ],
+    "runtime": 144,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d9/WakeUpDeadMan_poster.jpg",
+    "rating": 3,
+    "watched": "2025-12-21",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Phantom Thread",
+    "type": "film",
+    "year": 2017,
+    "wiki": "Phantom Thread",
+    "director": [
+      "Paul Thomas Anderson"
+    ],
+    "cast": [
+      "Daniel Day-Lewis",
+      "Lesley Manville",
+      "Vicky Krieps"
+    ],
+    "runtime": 130,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1e/Phantom_Thread.png",
+    "rating": 4,
+    "liked": true,
+    "watched": "2025-11-22",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "No Country for Old Men",
+    "type": "film",
+    "year": 2007,
+    "wiki": "No Country for Old Men",
+    "director": [
+      "Joel Coen",
+      "Ethan Coen"
+    ],
+    "cast": [
+      "Tommy Lee Jones",
+      "Javier Bardem",
+      "Josh Brolin",
+      "Kelly Macdonald"
+    ],
+    "runtime": 122,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English",
+      "Spanish"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8b/No_Country_for_Old_Men_poster.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2025-11-02",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Weapons",
+    "type": "film",
+    "year": 2025,
+    "wiki": "Weapons (2025 film)",
+    "director": [
+      "Zach Cregger"
+    ],
+    "cast": [
+      "Josh Brolin",
+      "Julia Garner",
+      "Alden Ehrenreich",
+      "Austin Abrams"
+    ],
+    "runtime": 128,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6d/Weapons_film_2025.jpeg",
+    "rating": 3.5,
+    "liked": true,
+    "watched": "2025-10-29",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Lighthouse",
+    "type": "film",
+    "year": 2019,
+    "wiki": "The Lighthouse (2019 film)",
+    "director": [
+      "Robert Eggers"
+    ],
+    "cast": [
+      "Willem Dafoe",
+      "Robert Pattinson"
+    ],
+    "runtime": 109,
+    "country": [
+      "United States",
+      "Canada"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2c/The_Lighthouse.jpeg",
+    "rating": 5,
+    "liked": true,
+    "watched": "2025-10-25",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Ballad of Wallis Island",
+    "type": "film",
+    "year": 2025,
+    "wiki": "The Ballad of Wallis Island",
+    "director": [
+      "James Griffiths"
+    ],
+    "cast": [
+      "Tom Basden",
+      "Tim Key",
+      "Carey Mulligan"
+    ],
+    "runtime": 100,
+    "country": [
+      "United Kingdom"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e9/003_Ballad_1080x1600_DigitalPayoff_V2.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2025-06-13",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Phoenician Scheme",
+    "type": "film",
+    "year": 2025,
+    "wiki": "The Phoenician Scheme",
+    "director": [
+      "Wes Anderson"
+    ],
+    "cast": [
+      "Benicio del Toro",
+      "Mia Threapleton",
+      "Michael Cera",
+      "Riz Ahmed"
+    ],
+    "runtime": 101,
+    "country": [
+      "United States",
+      "Germany"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/The_Phoenician_Scheme_theatrical_poster.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2025-05-20",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Mickey 17",
+    "type": "film",
+    "year": 2025,
+    "wiki": "Mickey 17",
+    "director": [
+      "Bong Joon Ho"
+    ],
+    "cast": [
+      "Robert Pattinson",
+      "Naomi Ackie",
+      "Steven Yeun",
+      "Toni Collette"
+    ],
+    "runtime": 137,
+    "country": [
+      "United States",
+      "South Korea"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2d/Mickey_17_film_poster.png",
+    "rating": 4,
+    "liked": true,
+    "watched": "2025-03-09",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Three Colours: Blue",
+    "type": "film",
+    "year": 1993,
+    "wiki": "Three Colours: Blue",
+    "director": [
+      "Krzysztof Kieślowski"
+    ],
+    "cast": [
+      "Juliette Binoche",
+      "Benoît Régent",
+      "Hélène Vincent",
+      "Florence Pernel"
+    ],
+    "runtime": 98,
+    "language": [
+      "French"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8c/Three_Colours_Blue_%28film_poster%29.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2025-02-25",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Paris Is Burning",
+    "type": "film",
+    "year": 1990,
+    "wiki": "Paris Is Burning (film)",
+    "director": [
+      "Jennie Livingston"
+    ],
+    "cast": [
+      "Dorian Corey",
+      "Pepper LaBeija",
+      "Venus Xtravaganza",
+      "Octavia St. Laurent"
+    ],
+    "runtime": 78,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/Paris-is-burning-movie-poster-md.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2025-02-15",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Florida Project",
+    "type": "film",
+    "year": 2017,
+    "wiki": "The Florida Project",
+    "director": [
+      "Sean Baker"
+    ],
+    "cast": [
+      "Willem Dafoe",
+      "Brooklynn Kimberly Prince",
+      "Bria Vinaite",
+      "Valeria Cotto"
+    ],
+    "runtime": 111,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b2/The_Florida_Project.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2025-02-14",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "type": "film",
+    "year": 2004,
+    "wiki": "Eternal Sunshine of the Spotless Mind",
+    "director": [
+      "Michel Gondry"
+    ],
+    "cast": [
+      "Jim Carrey",
+      "Kate Winslet",
+      "Kirsten Dunst",
+      "Mark Ruffalo"
+    ],
+    "runtime": 108,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a4/Eternal_Sunshine_of_the_Spotless_Mind.png",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2025-02-03",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Lars and the Real Girl",
+    "type": "film",
+    "year": 2007,
+    "wiki": "Lars and the Real Girl",
+    "director": [
+      "Craig Gillespie"
+    ],
+    "cast": [
+      "Ryan Gosling",
+      "Emily Mortimer",
+      "Paul Schneider",
+      "Kelli Garner"
+    ],
+    "runtime": 106,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/Lars_real_girl.jpg",
+    "rating": 3.5,
+    "watched": "2025-02-01",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Inherent Vice",
+    "type": "film",
+    "year": 2014,
+    "wiki": "Inherent Vice (film)",
+    "director": [
+      "Paul Thomas Anderson"
+    ],
+    "cast": [
+      "Joaquin Phoenix",
+      "Josh Brolin",
+      "Owen Wilson",
+      "Katherine Waterston"
+    ],
+    "runtime": 149,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/3c/Inherent_Vice_film_poster.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2025-01-30",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Nightbitch",
+    "type": "film",
+    "year": 2024,
+    "wiki": "Nightbitch (film)",
+    "director": [
+      "Marielle Heller"
+    ],
+    "cast": [
+      "Amy Adams",
+      "Scoot McNairy",
+      "Arleigh Snowden",
+      "Emmett Snowden"
+    ],
+    "runtime": 99,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/41/Nightbitch_Poster.jpg",
+    "rating": 3,
+    "watched": "2025-01-25",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "A Real Pain",
+    "type": "film",
+    "year": 2024,
+    "wiki": "A Real Pain",
+    "director": [
+      "Jesse Eisenberg"
+    ],
+    "cast": [
+      "Jesse Eisenberg",
+      "Kieran Culkin",
+      "Will Sharpe",
+      "Jennifer Grey"
+    ],
+    "runtime": 90,
+    "country": [
+      "Poland",
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7e/A_Real_Pain_%282024_film%29_poster.jpg",
+    "rating": 3.5,
+    "watched": "2025-01-13",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Substance",
+    "type": "film",
+    "year": 2024,
+    "wiki": "The Substance",
+    "director": [
+      "Coralie Fargeat"
+    ],
+    "cast": [
+      "Demi Moore",
+      "Margaret Qualley",
+      "Dennis Quaid"
+    ],
+    "runtime": 141,
+    "country": [
+      "France",
+      "United Kingdom",
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/ff/The_Substance_poster.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2025-01-11",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Nosferatu",
+    "type": "film",
+    "year": 1922,
+    "wiki": "Nosferatu",
+    "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg/500px-Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg",
+    "director": [
+      "F. W. Murnau"
+    ],
+    "cast": [
+      "Max Schreck",
+      "Gustav von Wangenheim",
+      "Greta Schröder",
+      "Alexander Granach"
+    ],
+    "runtime": 63,
+    "country": [
+      "Weimar Republic"
+    ],
+    "language": [
+      "Silent film",
+      "German intertitles"
+    ],
+    "rating": 4,
+    "watched": "2025-01-11",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Air Force One",
+    "type": "film",
+    "year": 1997,
+    "wiki": "Air Force One (film)",
+    "director": [
+      "Wolfgang Petersen"
+    ],
+    "cast": [
+      "Harrison Ford",
+      "Gary Oldman",
+      "Wendy Crewson",
+      "Paul Guilfoyle"
+    ],
+    "runtime": 124,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English",
+      "Russian"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2a/Air_Force_One_%28movie_poster%29.jpg",
+    "rating": 2,
+    "watched": "2025-01-04",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Heretic",
+    "type": "film",
+    "year": 2024,
+    "wiki": "Heretic (film)",
+    "director": [
+      "Scott Beck",
+      "Bryan Woods"
+    ],
+    "cast": [
+      "Hugh Grant",
+      "Sophie Thatcher",
+      "Chloe East"
+    ],
+    "runtime": 111,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cb/Heretic_film_poster.jpg",
+    "rating": 2.5,
+    "watched": "2025-01-04",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Airplane!",
+    "type": "film",
+    "year": 1980,
+    "wiki": "Airplane!",
+    "director": [
+      "Jim Abrahams",
+      "David Zucker",
+      "Jerry Zucker"
+    ],
+    "cast": [
+      "Robert Hays",
+      "Julie Hagerty"
+    ],
+    "runtime": 87,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/21/Airplane%21_%281980_film%29.jpg",
+    "rating": 3.5,
+    "watched": "2024-12-14",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Wicked",
+    "type": "film",
+    "year": 2024,
+    "wiki": "Wicked (2024 film)",
+    "director": [
+      "Jon M. Chu"
+    ],
+    "cast": [
+      "Cynthia Erivo",
+      "Ariana Grande",
+      "Jonathan Bailey",
+      "Ethan Slater"
+    ],
+    "runtime": 160,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/3c/Wicked_%282024_film%29_poster.png",
+    "rating": 3.5,
+    "liked": true,
+    "watched": "2024-12-05",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Problemista",
+    "type": "film",
+    "year": 2023,
+    "wiki": "Problemista",
+    "director": [
+      "Julio Torres"
+    ],
+    "cast": [
+      "Tilda Swinton",
+      "Julio Torres",
+      "RZA",
+      "Greta Lee"
+    ],
+    "runtime": 105,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English",
+      "Spanish"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Problemista_poster.png",
+    "rating": 4,
+    "liked": true,
+    "watched": "2024-10-02",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Outrun",
+    "type": "film",
+    "year": 2024,
+    "wiki": "The Outrun (film)",
+    "director": [
+      "Nora Fingscheidt"
+    ],
+    "cast": [
+      "Saoirse Ronan",
+      "Paapa Essiedu",
+      "Nabil Elouahabi",
+      "Izuka Hoyle"
+    ],
+    "runtime": 118,
+    "country": [
+      "Germany",
+      "United Kingdom"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/68/The_Outrun_poster.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2024-09-30",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Big Lebowski",
+    "type": "film",
+    "year": 1998,
+    "wiki": "The Big Lebowski",
+    "director": [
+      "Joel Coen"
+    ],
+    "cast": [
+      "Jeff Bridges",
+      "John Goodman",
+      "Julianne Moore",
+      "Steve Buscemi"
+    ],
+    "runtime": 117,
+    "country": [
+      "United States",
+      "United Kingdom"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/35/Biglebowskiposter.jpg",
+    "rating": 3.5,
+    "liked": true,
+    "watched": "2024-09-24",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Longlegs",
+    "type": "film",
+    "year": 2024,
+    "wiki": "Longlegs",
+    "director": [
+      "Osgood Perkins"
+    ],
+    "cast": [
+      "Maika Monroe",
+      "Blair Underwood",
+      "Alicia Witt",
+      "Nicolas Cage"
+    ],
+    "runtime": 101,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/60/Longlegs_film_poster.jpg",
+    "rating": 3.5,
+    "watched": "2024-09-05",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Kinds of Kindness",
+    "type": "film",
+    "year": 2024,
+    "wiki": "Kinds of Kindness",
+    "director": [
+      "Yorgos Lanthimos"
+    ],
+    "cast": [
+      "Emma Stone",
+      "Jesse Plemons",
+      "Willem Dafoe",
+      "Margaret Qualley"
+    ],
+    "runtime": 164,
+    "country": [
+      "Ireland",
+      "United Kingdom",
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9c/Kinds_of_Kindness_film_poster.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2024-07-15",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Worst Person in the World",
+    "type": "film",
+    "year": 2021,
+    "wiki": "The Worst Person in the World",
+    "director": [
+      "Joachim Trier"
+    ],
+    "cast": [
+      "Renate Reinsve",
+      "Anders Danielsen Lie",
+      "Herbert Nordrum"
+    ],
+    "runtime": 128,
+    "country": [
+      "Norway",
+      "France",
+      "Denmark",
+      "Sweden"
+    ],
+    "language": [
+      "Norwegian"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/54/The_Worst_Person_in_the_World_%28film%29.jpg",
+    "rating": 5,
+    "liked": true,
+    "watched": "2024-06-14",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Bones and All",
+    "type": "film",
+    "year": 2022,
+    "wiki": "Bones and All",
+    "director": [
+      "Luca Guadagnino"
+    ],
+    "cast": [
+      "Taylor Russell",
+      "Timothée Chalamet",
+      "Michael Stuhlbarg",
+      "André Holland"
+    ],
+    "runtime": 130,
+    "country": [
+      "Italy",
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5f/Bones_and_All.jpg",
+    "rating": 3.5,
+    "watched": "2024-05-30",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Challengers",
+    "type": "film",
+    "year": 2024,
+    "wiki": "Challengers (film)",
+    "director": [
+      "Luca Guadagnino"
+    ],
+    "cast": [
+      "Zendaya",
+      "Josh O'Connor",
+      "Mike Faist"
+    ],
+    "runtime": 131,
+    "country": [
+      "United States",
+      "Italy"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b4/Challengers_2024_poster.jpeg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2024-04-26",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Paris, Texas",
+    "type": "film",
+    "year": 1984,
+    "wiki": "Paris, Texas (film)",
+    "director": [
+      "Wim Wenders"
+    ],
+    "cast": [
+      "Harry Dean Stanton",
+      "Nastassja Kinski",
+      "Dean Stockwell",
+      "Aurore Clément"
+    ],
+    "runtime": 147,
+    "country": [
+      "West Germany",
+      "France",
+      "United Kingdom"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/Paris%2C_Texas_%281984_film_poster%29.png",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2024-04-08",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Dune: Part Two",
+    "type": "film",
+    "year": 2024,
+    "wiki": "Dune: Part Two",
+    "director": [
+      "Denis Villeneuve"
+    ],
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson",
+      "Josh Brolin"
+    ],
+    "runtime": 165,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/52/Dune_Part_Two_poster.jpeg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2024-04-01",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "A Cure for Wellness",
+    "type": "film",
+    "year": 2016,
+    "wiki": "A Cure for Wellness",
+    "director": [
+      "Gore Verbinski"
+    ],
+    "cast": [
+      "Dane DeHaan",
+      "Jason Isaacs",
+      "Mia Goth",
+      "Harry Groener"
+    ],
+    "runtime": 147,
+    "country": [
+      "United States",
+      "Germany",
+      "Luxembourg"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/df/CureforWellnessOfficialPoster.jpeg",
+    "rating": 3.5,
+    "watched": "2024-04-01",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "American Fiction",
+    "type": "film",
+    "year": 2023,
+    "wiki": "American Fiction (film)",
+    "director": [
+      "Cord Jefferson"
+    ],
+    "cast": [
+      "Jeffrey Wright",
+      "Tracee Ellis Ross",
+      "John Ortiz",
+      "Erika Alexander"
+    ],
+    "runtime": 117,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d7/American_fiction_xxlg.jpg",
+    "rating": 4,
+    "liked": true,
+    "watched": "2024-03-03",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "All of Us Strangers",
+    "type": "film",
+    "year": 2023,
+    "wiki": "All of Us Strangers",
+    "director": [
+      "Andrew Haigh"
+    ],
+    "cast": [
+      "Andrew Scott",
+      "Paul Mescal",
+      "Jamie Bell",
+      "Claire Foy"
+    ],
+    "runtime": 105,
+    "country": [
+      "United Kingdom"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5d/All_of_Us_Strangers_poster.jpg",
+    "rating": 3.5,
+    "watched": "2024-02-23",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Brokeback Mountain",
+    "type": "film",
+    "year": 2005,
+    "wiki": "Brokeback Mountain",
+    "director": [
+      "Ang Lee"
+    ],
+    "cast": [
+      "Heath Ledger",
+      "Jake Gyllenhaal",
+      "Linda Cardellini",
+      "Anna Faris"
+    ],
+    "runtime": 134,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a1/Brokeback_mountain.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2024-02",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Anatomy of a Fall",
+    "type": "film",
+    "year": 2023,
+    "wiki": "Anatomy of a Fall",
+    "director": [
+      "Justine Triet"
+    ],
+    "cast": [
+      "Sandra Hüller",
+      "Swann Arlaud",
+      "Milo Machado-Graner",
+      "Antoine Reinartz"
+    ],
+    "runtime": 152,
+    "country": [
+      "France"
+    ],
+    "language": [
+      "French",
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/Anatomy_of_a_Fall_%282023%29_film_poster.jpg",
+    "rating": 5,
+    "liked": true,
+    "watched": "2024-02",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Together Together",
+    "type": "film",
+    "year": 2021,
+    "wiki": "Together Together",
+    "director": [
+      "Nikole Beckwith"
+    ],
+    "cast": [
+      "Ed Helms",
+      "Patti Harrison"
+    ],
+    "runtime": 90,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b0/Together_Together_film_poster.png",
+    "rating": 3.5,
+    "liked": true,
+    "watched": "2024-02",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Frances Ha",
+    "type": "film",
+    "year": 2012,
+    "wiki": "Frances Ha",
+    "director": [
+      "Noah Baumbach"
+    ],
+    "cast": [
+      "Greta Gerwig",
+      "Mickey Sumner"
+    ],
+    "runtime": 86,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/69/Frances_Ha_poster.png",
+    "rating": 4,
+    "liked": true,
+    "watched": "2024-01-21",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Favourite",
+    "type": "film",
+    "year": 2018,
+    "wiki": "The Favourite (2018 film)",
+    "director": [
+      "Yorgos Lanthimos"
+    ],
+    "cast": [
+      "Olivia Colman",
+      "Emma Stone",
+      "Rachel Weisz"
+    ],
+    "runtime": 120,
+    "country": [
+      "Ireland",
+      "United Kingdom",
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cc/The_Favourite.png",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2024-01-20",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Poor Things",
+    "type": "film",
+    "year": 2023,
+    "wiki": "Poor Things (film)",
+    "director": [
+      "Yorgos Lanthimos"
+    ],
+    "cast": [
+      "Emma Stone",
+      "Mark Ruffalo",
+      "Willem Dafoe",
+      "Ramy Youssef"
+    ],
+    "runtime": 142,
+    "country": [
+      "Ireland",
+      "United Kingdom",
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f3/Poor_Things_poster.jpg",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2024-01-12",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Usual Suspects",
+    "type": "film",
+    "year": 1995,
+    "wiki": "The Usual Suspects",
+    "director": [
+      "Bryan Singer"
+    ],
+    "cast": [
+      "Stephen Baldwin",
+      "Gabriel Byrne",
+      "Benicio del Toro",
+      "Chazz Palminteri"
+    ],
+    "runtime": 106,
+    "country": [
+      "United States",
+      "Germany"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9c/Usual_suspects_ver1.jpg",
+    "rating": 3,
+    "watched": "2023-12-28",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Killing of a Sacred Deer",
+    "type": "film",
+    "year": 2017,
+    "wiki": "The Killing of a Sacred Deer",
+    "director": [
+      "Yorgos Lanthimos"
+    ],
+    "cast": [
+      "Colin Farrell",
+      "Nicole Kidman",
+      "Barry Keoghan",
+      "Raffey Cassidy"
+    ],
+    "runtime": 121,
+    "country": [
+      "Ireland",
+      "United Kingdom"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Killing_of_a_Sacred_Deer.png",
+    "rating": 4.5,
+    "liked": true,
+    "watched": "2023-12-28",
+    "tags": [],
+    "review": []
+  }
+]
