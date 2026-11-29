@@ -1,5 +1,27 @@
 [
   {
+    "title": "You Can See Everything",
+    "type": "film",
+    "year": 2026,
+    "wiki": "You Can See Everything",
+    "director": [
+      "Nathan Fielder",
+      "Lance Oppenheim"
+    ],
+    "runtime": 174,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg",
+    "rating": 3.75,
+    "watched": "2026-11-28",
+    "tags": [],
+    "review": []
+  },
+  {
     "title": "La Bola Negra",
     "type": "film",
     "year": 2026,
