@@ -1,5 +1,33 @@
 [
   {
+    "title": "Widow's Bay (Season 1)",
+    "type": "tv",
+    "year": 2026,
+    "wiki": "Widow's Bay",
+    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Widow%27s_Bay_%28logo%29.svg/500px-Widow%27s_Bay_%28logo%29.svg.png",
+    "creator": [
+      "Katie Dippold"
+    ],
+    "cast": [
+      "Matthew Rhys",
+      "Kate O'Flynn",
+      "Kevin Carroll",
+      "Dale Dickey"
+    ],
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "seasons": 1,
+    "episodes": 10,
+    "rating": 3.5,
+    "watched": "2026-11-29",
+    "tags": [],
+    "review": []
+  },
+  {
     "title": "You Can See Everything",
     "type": "film",
     "year": 2026,
@@ -76,34 +104,6 @@
     "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Primetime_poster.jpeg",
     "rating": 3.5,
     "watched": "2026-11-07",
-    "tags": [],
-    "review": []
-  },
-  {
-    "title": "Widow's Bay (Season 1)",
-    "type": "tv",
-    "year": 2026,
-    "wiki": "Widow's Bay",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Widow%27s_Bay_%28logo%29.svg/500px-Widow%27s_Bay_%28logo%29.svg.png",
-    "creator": [
-      "Katie Dippold"
-    ],
-    "cast": [
-      "Matthew Rhys",
-      "Kate O'Flynn",
-      "Kevin Carroll",
-      "Dale Dickey"
-    ],
-    "country": [
-      "United States"
-    ],
-    "language": [
-      "English"
-    ],
-    "seasons": 1,
-    "episodes": 10,
-    "rating": 3.5,
-    "watched": "2026-11",
     "tags": [],
     "review": []
   },
