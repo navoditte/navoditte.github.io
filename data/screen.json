@@ -1777,5 +1777,57 @@
     "watched": "2023-12-28",
     "tags": [],
     "review": []
+  },
+  {
+    "title": "The Drama",
+    "type": "film",
+    "year": 2026,
+    "wiki": "The Drama (film)",
+    "director": [
+      "Kristoffer Borgli"
+    ],
+    "cast": [
+      "Zendaya",
+      "Robert Pattinson"
+    ],
+    "runtime": 105,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/54/The_Drama_%28film%29_poster.jpg",
+    "rating": 4.0,
+    "watched": "2026-12-10",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Perfect Blue",
+    "type": "film",
+    "year": 1997,
+    "wiki": "Perfect Blue",
+    "director": [
+      "Satoshi Kon"
+    ],
+    "cast": [
+      "Junko Iwao",
+      "Rica Matsumoto",
+      "Shiho Niiyama",
+      "Masaaki Okura"
+    ],
+    "runtime": 81,
+    "country": [
+      "Japan"
+    ],
+    "language": [
+      "Japanese"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2a/Perfectblueposter.png",
+    "rating": 4.0,
+    "watched": "2026-12-10",
+    "tags": [],
+    "review": []
   }
 ]
