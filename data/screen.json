@@ -1829,5 +1829,60 @@
     "watched": "2026-12-10",
     "tags": [],
     "review": []
+  },
+  {
+    "title": "Tenet",
+    "type": "film",
+    "year": 2020,
+    "wiki": "Tenet",
+    "director": [
+      "Christopher Nolan"
+    ],
+    "cast": [
+      "John David Washington",
+      "Robert Pattinson",
+      "Elizabeth Debicki",
+      "Dimple Kapadia"
+    ],
+    "runtime": 150,
+    "country": [
+      "United Kingdom",
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/14/Tenet_movie_poster.jpg",
+    "rating": 2.5,
+    "watched": "2026-12-17",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "Dune: Part Three",
+    "type": "film",
+    "year": 2026,
+    "wiki": "Dune: Part Three",
+    "director": [
+      "Denis Villeneuve"
+    ],
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Jason Momoa",
+      "Florence Pugh"
+    ],
+    "runtime": 150,
+    "country": [
+      "United States"
+    ],
+    "language": [
+      "English"
+    ],
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg",
+    "rating": 3.75,
+    "watched": "2026-12-18",
+    "tags": [],
+    "review": []
   }
 ]
