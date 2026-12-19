@@ -1799,6 +1799,7 @@
     ],
     "poster": "https://upload.wikimedia.org/wikipedia/en/5/54/The_Drama_%28film%29_poster.jpg",
     "rating": 4.0,
+    "liked": true,
     "watched": "2026-12-10",
     "tags": [],
     "review": []
@@ -1826,6 +1827,7 @@
     ],
     "poster": "https://upload.wikimedia.org/wikipedia/en/2/2a/Perfectblueposter.png",
     "rating": 4.0,
+    "liked": true,
     "watched": "2026-12-10",
     "tags": [],
     "review": []
